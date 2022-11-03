@@ -1,6 +1,8 @@
 # Unity 1週間ゲームジャム お題「ためる」参加作品
 [作品ページ](https://unityroom.com/games/piggybank) (Unityroomへ移動します)
 
+
+
 # ゲーム紹介
 貯金箱の大きさには限りがあります。<br/>
 コインを両替することでスペースを確保しより多くのお金を貯めましょう！<br/>
@@ -13,3 +15,4 @@
 * 2022-9-11 R1.0リリース
 
 # ソースコード
+[GitHub](https://github.com/penneconpomodoro/PiggyBand)
