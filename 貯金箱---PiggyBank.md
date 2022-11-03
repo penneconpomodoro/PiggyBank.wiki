@@ -1,5 +1,5 @@
 # Unity 1週間ゲームジャム お題「ためる」参加作品<br/>
-[作品ページ](https://unityroom.com/games/piggybank) (Unityroomへ移動します)<br/>
+[作品ページ](https://unityroom.com/games/piggybank) (Unityroomへ移動)<br/>
 ![aaa](https://object-storage.tyo1.conoha.io/v1/nc_df3bdbc45bc04950b558834f5728517a/unityroom_production/icon/35280/icon_20220918_113844.gif)
 
 # ゲーム紹介
@@ -10,7 +10,7 @@
 * マネーアイドルエクスチェンジャー (フェイス)
 
 # リリースノート
-詳細は[こちら](https://pitch-ceramic-df7.notion.site/bc9633bed414441db22b58b5c4cd6130) (Notionへ移動します)
+詳細は[こちら](https://pitch-ceramic-df7.notion.site/bc9633bed414441db22b58b5c4cd6130) (Notionへ移動)
 * 2022-9-24 R1.2リリース
 * 2022-9-18 R1.1リリース
 * 2022-9-11 R1.0リリース
