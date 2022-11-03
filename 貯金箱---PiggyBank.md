@@ -10,7 +10,7 @@
 * マネーアイドルエクスチェンジャー (フェイス)
 
 # リリースノート
-詳細は[こちら](https://pitch-ceramic-df7.notion.site/bc9633bed414441db22b58b5c4cd6130)。 (Notionへ移動します)
+詳細は[こちら](https://pitch-ceramic-df7.notion.site/bc9633bed414441db22b58b5c4cd6130) (Notionへ移動します)
 * 2022-9-24 R1.2リリース
 * 2022-9-18 R1.1リリース
 * 2022-9-11 R1.0リリース
